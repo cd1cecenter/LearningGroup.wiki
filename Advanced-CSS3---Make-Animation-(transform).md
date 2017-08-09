@@ -1,15 +1,9 @@
 ## CSS3 Animation简单介绍
 ***
 
-CSS3 Animation与HTML5中的Canvas绘制动画不同：
+**CSS3 Animation**与**Flash**, **JavaScript**, **jQuery**, **Canvas**绘制动画有所不同，**CSS3 Animation**只应用在页面上已存在的**DOM**元素上，而且他跟**Flash**和**JavaScript**以及**jQuery**制作出来的动画效果不一样，因为我们使用CSS3的Animation制作动画我们可以省去复杂的js, jquery代码（对于不懂js的人来说是件好事）；
 
-CSS3 Animation只应用在页面上已存在的DOM元素上，而且他跟Flash和JavaScript以及jQuery制作出来的动画效果不一样，因为我们使用CSS3的Animation制作动画我们可以省去复杂的js,jquery代码（对于不懂js的人来说是件好事）；
-
-CSS3不足之处:
-
-用CSS3 Animation能创建自己想要的一些动画效果，但是有点**简单粗糙**，如果想要制作比较好的动画，建议还是使用flash或js等。
-
-虽说CSS3 Animation制作出来的动画**简单粗糙**，但是值得一学。
+**CSS3 Animation**不足之处就是有点**简单粗糙**，如果想要制作比较好的动画，建议还是使用flash或js等。虽说CSS3 Animation制作出来的动画**简单粗糙**，但是值得一学。
 
 制作动画的三个属性：
 1. transform（变形）
